@@ -20,53 +20,6 @@
 <channel id="discoverscience"><display-name>Discover Science</display-name></channel>
 <channel id="beattv"><display-name>Beat TV</display-name></channel>
 <channel id="tastekitchen"><display-name>Taste Kitchen</display-name></channel>
-<programme start="20261129233000 +0000" stop="20261130003000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130003000 +0000" stop="20261130013000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130013000 +0000" stop="20261130033000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130033000 +0000" stop="20261130043000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130043000 +0000" stop="20261130053000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130053000 +0000" stop="20261130060000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130060000 +0000" stop="20261130070000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130070000 +0000" stop="20261130090000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130090000 +0000" stop="20261130103000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130103000 +0000" stop="20261130113000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130113000 +0000" stop="20261130123000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130123000 +0000" stop="20261130133000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130133000 +0000" stop="20261130140000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130140000 +0000" stop="20261130150000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130150000 +0000" stop="20261130170000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130170000 +0000" stop="20261130173000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130173000 +0000" stop="20261130183000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130183000 +0000" stop="20261130203000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130203000 +0000" stop="20261130213000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130213000 +0000" stop="20261130220000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130220000 +0000" stop="20261130223000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130223000 +0000" stop="20261130233000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130233000 +0000" stop="20261201000000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201000000 +0000" stop="20261201010000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201010000 +0000" stop="20261201013000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201013000 +0000" stop="20261201020000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201020000 +0000" stop="20261201030000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201030000 +0000" stop="20261201043000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201043000 +0000" stop="20261201053000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201053000 +0000" stop="20261201063000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201063000 +0000" stop="20261201070000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201070000 +0000" stop="20261201073000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201073000 +0000" stop="20261201080000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201080000 +0000" stop="20261201083000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201083000 +0000" stop="20261201100000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201100000 +0000" stop="20261201103000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201103000 +0000" stop="20261201123000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201123000 +0000" stop="20261201133000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201133000 +0000" stop="20261201140000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201140000 +0000" stop="20261201153000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201153000 +0000" stop="20261201170000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201170000 +0000" stop="20261201180000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201180000 +0000" stop="20261201200000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201200000 +0000" stop="20261201213000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201213000 +0000" stop="20261201220000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201220000 +0000" stop="20261201223000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201223000 +0000" stop="20261201233000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
 <programme start="20261201233000 +0000" stop="20261202003000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
 <programme start="20261202003000 +0000" stop="20261202010000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
 <programme start="20261202010000 +0000" stop="20261202023000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
@@ -557,51 +510,54 @@
 <programme start="20261222220000 +0000" stop="20261222223000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
 <programme start="20261222223000 +0000" stop="20261222233000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
 <programme start="20261222233000 +0000" stop="20261223003000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130000000 +0000" stop="20261130003000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130003000 +0000" stop="20261130010000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130010000 +0000" stop="20261130013000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130013000 +0000" stop="20261130033000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130033000 +0000" stop="20261130053000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130053000 +0000" stop="20261130063000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130063000 +0000" stop="20261130083000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130083000 +0000" stop="20261130090000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130090000 +0000" stop="20261130093000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130093000 +0000" stop="20261130113000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130113000 +0000" stop="20261130120000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130120000 +0000" stop="20261130123000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130123000 +0000" stop="20261130133000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130133000 +0000" stop="20261130140000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130140000 +0000" stop="20261130160000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130160000 +0000" stop="20261130163000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130163000 +0000" stop="20261130173000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130173000 +0000" stop="20261130180000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130190000 +0000" stop="20261130203000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130203000 +0000" stop="20261130223000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130223000 +0000" stop="20261130233000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130233000 +0000" stop="20261201003000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201003000 +0000" stop="20261201010000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201010000 +0000" stop="20261201020000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201020000 +0000" stop="20261201023000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201023000 +0000" stop="20261201033000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201033000 +0000" stop="20261201040000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201040000 +0000" stop="20261201050000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201050000 +0000" stop="20261201063000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201063000 +0000" stop="20261201083000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201083000 +0000" stop="20261201100000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201100000 +0000" stop="20261201103000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201103000 +0000" stop="20261201113000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201113000 +0000" stop="20261201130000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201130000 +0000" stop="20261201143000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201143000 +0000" stop="20261201150000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201150000 +0000" stop="20261201153000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201153000 +0000" stop="20261201163000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201163000 +0000" stop="20261201180000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201180000 +0000" stop="20261201200000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201200000 +0000" stop="20261201210000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201210000 +0000" stop="20261201220000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201220000 +0000" stop="20261201223000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201223000 +0000" stop="20261201230000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223010000 +0000" stop="20261223023000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223030000 +0000" stop="20261223033000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223060000 +0000" stop="20261223063000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223063000 +0000" stop="20261223073000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223080000 +0000" stop="20261223083000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223083000 +0000" stop="20261223093000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223093000 +0000" stop="20261223103000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223103000 +0000" stop="20261223110000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223110000 +0000" stop="20261223123000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223123000 +0000" stop="20261223143000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223143000 +0000" stop="20261223153000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223153000 +0000" stop="20261223160000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223160000 +0000" stop="20261223180000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223180000 +0000" stop="20261223193000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223193000 +0000" stop="20261223213000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223213000 +0000" stop="20261223220000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223220000 +0000" stop="20261224000000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224003000 +0000" stop="20261224020000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224030000 +0000" stop="20261224043000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224043000 +0000" stop="20261224050000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224050000 +0000" stop="20261224060000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224060000 +0000" stop="20261224063000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224063000 +0000" stop="20261224080000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224080000 +0000" stop="20261224083000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224083000 +0000" stop="20261224090000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224090000 +0000" stop="20261224100000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224100000 +0000" stop="20261224113000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224130000 +0000" stop="20261224140000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224150000 +0000" stop="20261224153000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224153000 +0000" stop="20261224173000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224173000 +0000" stop="20261224180000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224180000 +0000" stop="20261224183000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224183000 +0000" stop="20261224200000 +0000" channel="globalnews24"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224200000 +0000" stop="20261224220000 +0000" channel="globalnews24"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="globalnews24"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224223000 +0000" stop="20261225003000 +0000" channel="globalnews24"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
 <programme start="20261201230000 +0000" stop="20261202010000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
 <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
 <programme start="20261202020000 +0000" stop="20261202033000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
@@ -1050,55 +1006,49 @@
 <programme start="20261222220000 +0000" stop="20261222223000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
 <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
 <programme start="20261222230000 +0000" stop="20261223010000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261129231500 +0000" stop="20261130004500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130004500 +0000" stop="20261130014500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130014500 +0000" stop="20261130031500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130031500 +0000" stop="20261130041500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130041500 +0000" stop="20261130044500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130044500 +0000" stop="20261130054500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130054500 +0000" stop="20261130071500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130071500 +0000" stop="20261130081500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130081500 +0000" stop="20261130091500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130091500 +0000" stop="20261130101500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130101500 +0000" stop="20261130121500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130121500 +0000" stop="20261130124500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130124500 +0000" stop="20261130131500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130131500 +0000" stop="20261130141500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130141500 +0000" stop="20261130151500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130151500 +0000" stop="20261130164500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130164500 +0000" stop="20261130171500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130171500 +0000" stop="20261130181500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130181500 +0000" stop="20261130184500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130184500 +0000" stop="20261130194500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130194500 +0000" stop="20261130204500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130204500 +0000" stop="20261130214500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261130214500 +0000" stop="20261130221500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261130221500 +0000" stop="20261130231500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261130231500 +0000" stop="20261130234500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261130234500 +0000" stop="20261201004500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201004500 +0000" stop="20261201024500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201024500 +0000" stop="20261201031500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201031500 +0000" stop="20261201041500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201041500 +0000" stop="20261201044500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201044500 +0000" stop="20261201051500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201051500 +0000" stop="20261201071500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201071500 +0000" stop="20261201074500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201074500 +0000" stop="20261201081500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201081500 +0000" stop="20261201084500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201084500 +0000" stop="20261201094500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201094500 +0000" stop="20261201111500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201111500 +0000" stop="20261201114500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201114500 +0000" stop="20261201131500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201131500 +0000" stop="20261201141500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201141500 +0000" stop="20261201151500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201151500 +0000" stop="20261201154500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201154500 +0000" stop="20261201161500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201161500 +0000" stop="20261201171500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201171500 +0000" stop="20261201181500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
-<programme start="20261201181500 +0000" stop="20261201184500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261201184500 +0000" stop="20261201204500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
-<programme start="20261201204500 +0000" stop="20261201214500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
-<programme start="20261201214500 +0000" stop="20261201224500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223020000 +0000" stop="20261223033000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223033000 +0000" stop="20261223050000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223050000 +0000" stop="20261223070000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223073000 +0000" stop="20261223083000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223083000 +0000" stop="20261223093000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223093000 +0000" stop="20261223110000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223110000 +0000" stop="20261223113000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223113000 +0000" stop="20261223120000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223120000 +0000" stop="20261223140000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223150000 +0000" stop="20261223153000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223153000 +0000" stop="20261223160000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223160000 +0000" stop="20261223180000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223180000 +0000" stop="20261223183000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223183000 +0000" stop="20261223193000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223200000 +0000" stop="20261223203000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223203000 +0000" stop="20261223223000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223223000 +0000" stop="20261224003000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224010000 +0000" stop="20261224013000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224013000 +0000" stop="20261224020000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224020000 +0000" stop="20261224023000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224023000 +0000" stop="20261224030000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224043000 +0000" stop="20261224053000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224053000 +0000" stop="20261224073000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224073000 +0000" stop="20261224090000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224090000 +0000" stop="20261224093000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224093000 +0000" stop="20261224103000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224103000 +0000" stop="20261224123000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224123000 +0000" stop="20261224143000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224150000 +0000" stop="20261224153000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224153000 +0000" stop="20261224163000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224163000 +0000" stop="20261224183000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224183000 +0000" stop="20261224203000 +0000" channel="metronews"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224203000 +0000" stop="20261224223000 +0000" channel="metronews"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="metronews"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224230000 +0000" stop="20261225010000 +0000" channel="metronews"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
 <programme start="20261201224500 +0000" stop="20261202004500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
 <programme start="20261202004500 +0000" stop="20261202021500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
 <programme start="20261202021500 +0000" stop="20261202024500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
@@ -1571,58 +1521,48 @@
 <programme start="20261222204500 +0000" stop="20261222214500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
 <programme start="20261222214500 +0000" stop="20261222224500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
 <programme start="20261222224500 +0000" stop="20261223004500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
-<programme start="20261129234500 +0000" stop="20261130004500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130004500 +0000" stop="20261130011500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130011500 +0000" stop="20261130031500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130031500 +0000" stop="20261130044500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130044500 +0000" stop="20261130051500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130051500 +0000" stop="20261130064500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130064500 +0000" stop="20261130071500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130071500 +0000" stop="20261130084500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130084500 +0000" stop="20261130091500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130091500 +0000" stop="20261130094500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130094500 +0000" stop="20261130114500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130114500 +0000" stop="20261130121500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130121500 +0000" stop="20261130131500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130131500 +0000" stop="20261130144500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130144500 +0000" stop="20261130151500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130151500 +0000" stop="20261130154500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130154500 +0000" stop="20261130161500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130161500 +0000" stop="20261130171500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130171500 +0000" stop="20261130181500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130181500 +0000" stop="20261130184500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130184500 +0000" stop="20261130201500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130201500 +0000" stop="20261130211500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130211500 +0000" stop="20261130214500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130214500 +0000" stop="20261130224500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130224500 +0000" stop="20261130234500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130234500 +0000" stop="20261201014500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201014500 +0000" stop="20261201024500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201024500 +0000" stop="20261201044500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201044500 +0000" stop="20261201051500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201051500 +0000" stop="20261201071500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201071500 +0000" stop="20261201074500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201074500 +0000" stop="20261201084500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201084500 +0000" stop="20261201094500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201094500 +0000" stop="20261201104500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201104500 +0000" stop="20261201114500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201114500 +0000" stop="20261201121500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201121500 +0000" stop="20261201131500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201131500 +0000" stop="20261201134500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201134500 +0000" stop="20261201144500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201144500 +0000" stop="20261201151500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201151500 +0000" stop="20261201161500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201161500 +0000" stop="20261201164500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201164500 +0000" stop="20261201171500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201171500 +0000" stop="20261201174500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201174500 +0000" stop="20261201181500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201181500 +0000" stop="20261201191500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201191500 +0000" stop="20261201194500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201194500 +0000" stop="20261201201500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201201500 +0000" stop="20261201211500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201211500 +0000" stop="20261201214500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201214500 +0000" stop="20261201224500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201224500 +0000" stop="20261201234500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223004500 +0000" stop="20261223021500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223021500 +0000" stop="20261223024500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223024500 +0000" stop="20261223034500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223034500 +0000" stop="20261223044500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223044500 +0000" stop="20261223061500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223061500 +0000" stop="20261223064500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223064500 +0000" stop="20261223071500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223071500 +0000" stop="20261223081500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223081500 +0000" stop="20261223101500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223101500 +0000" stop="20261223104500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223104500 +0000" stop="20261223124500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223124500 +0000" stop="20261223134500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223134500 +0000" stop="20261223151500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223151500 +0000" stop="20261223161500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223161500 +0000" stop="20261223174500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223174500 +0000" stop="20261223184500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223184500 +0000" stop="20261223201500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261223201500 +0000" stop="20261223204500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261223204500 +0000" stop="20261223214500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261223214500 +0000" stop="20261223231500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261223231500 +0000" stop="20261224004500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224004500 +0000" stop="20261224011500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224011500 +0000" stop="20261224014500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224014500 +0000" stop="20261224021500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224021500 +0000" stop="20261224041500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224041500 +0000" stop="20261224054500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224054500 +0000" stop="20261224061500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224061500 +0000" stop="20261224074500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224074500 +0000" stop="20261224084500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224084500 +0000" stop="20261224104500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224104500 +0000" stop="20261224114500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224114500 +0000" stop="20261224121500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224121500 +0000" stop="20261224141500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224141500 +0000" stop="20261224161500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224161500 +0000" stop="20261224174500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224174500 +0000" stop="20261224181500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224181500 +0000" stop="20261224191500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224191500 +0000" stop="20261224194500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
+<programme start="20261224194500 +0000" stop="20261224204500 +0000" channel="businesstoday"><title>Market Watch</title><desc>Live markets, money and business news.</desc></programme>
+<programme start="20261224204500 +0000" stop="20261224224500 +0000" channel="businesstoday"><title>The Evening Report</title><desc>Headlines, analysis and interviews.</desc></programme>
+<programme start="20261224224500 +0000" stop="20261224231500 +0000" channel="businesstoday"><title>Morning Briefing</title><desc>The day's top stories, weather and travel.</desc></programme>
+<programme start="20261224231500 +0000" stop="20261225011500 +0000" channel="businesstoday"><title>World Today</title><desc>In-depth reports from around the globe.</desc></programme>
 <programme start="20261201234500 +0000" stop="20261202001500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
 <programme start="20261202001500 +0000" stop="20261202021500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
 <programme start="20261202021500 +0000" stop="20261202034500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
@@ -2095,53 +2035,47 @@
 <programme start="20261222214500 +0000" stop="20261222224500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
 <programme start="20261222224500 +0000" stop="20261222234500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
 <programme start="20261222234500 +0000" stop="20261223001500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261129234500 +0000" stop="20261130001500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130001500 +0000" stop="20261130021500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130021500 +0000" stop="20261130034500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130034500 +0000" stop="20261130044500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130044500 +0000" stop="20261130051500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130051500 +0000" stop="20261130054500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130054500 +0000" stop="20261130064500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130064500 +0000" stop="20261130074500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130074500 +0000" stop="20261130094500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130094500 +0000" stop="20261130114500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130114500 +0000" stop="20261130131500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130131500 +0000" stop="20261130141500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130141500 +0000" stop="20261130151500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130151500 +0000" stop="20261130164500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130164500 +0000" stop="20261130174500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130174500 +0000" stop="20261130181500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130181500 +0000" stop="20261130194500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130194500 +0000" stop="20261130201500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130201500 +0000" stop="20261130204500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130204500 +0000" stop="20261130224500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130224500 +0000" stop="20261130231500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130231500 +0000" stop="20261130234500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130234500 +0000" stop="20261201001500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201001500 +0000" stop="20261201004500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201004500 +0000" stop="20261201014500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201014500 +0000" stop="20261201021500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201021500 +0000" stop="20261201024500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201024500 +0000" stop="20261201031500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201031500 +0000" stop="20261201044500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201044500 +0000" stop="20261201061500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201061500 +0000" stop="20261201071500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201071500 +0000" stop="20261201074500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201074500 +0000" stop="20261201081500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201081500 +0000" stop="20261201101500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201101500 +0000" stop="20261201111500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201111500 +0000" stop="20261201121500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201121500 +0000" stop="20261201131500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201131500 +0000" stop="20261201151500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201151500 +0000" stop="20261201154500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201154500 +0000" stop="20261201164500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201164500 +0000" stop="20261201171500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201171500 +0000" stop="20261201181500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201181500 +0000" stop="20261201191500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201191500 +0000" stop="20261201204500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201204500 +0000" stop="20261201211500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201211500 +0000" stop="20261201221500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201221500 +0000" stop="20261201231500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223001500 +0000" stop="20261223021500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223021500 +0000" stop="20261223034500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223034500 +0000" stop="20261223041500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223041500 +0000" stop="20261223061500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223061500 +0000" stop="20261223064500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223064500 +0000" stop="20261223081500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223081500 +0000" stop="20261223101500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223101500 +0000" stop="20261223121500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223121500 +0000" stop="20261223134500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223134500 +0000" stop="20261223144500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223144500 +0000" stop="20261223151500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223151500 +0000" stop="20261223161500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223161500 +0000" stop="20261223164500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223164500 +0000" stop="20261223171500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223171500 +0000" stop="20261223174500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223174500 +0000" stop="20261223181500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223181500 +0000" stop="20261223201500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223201500 +0000" stop="20261223214500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223214500 +0000" stop="20261223224500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223224500 +0000" stop="20261224004500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224004500 +0000" stop="20261224011500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224011500 +0000" stop="20261224021500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224021500 +0000" stop="20261224024500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224024500 +0000" stop="20261224034500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224034500 +0000" stop="20261224054500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224054500 +0000" stop="20261224074500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224074500 +0000" stop="20261224094500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224094500 +0000" stop="20261224101500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224101500 +0000" stop="20261224104500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224104500 +0000" stop="20261224114500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224114500 +0000" stop="20261224131500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224131500 +0000" stop="20261224151500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224151500 +0000" stop="20261224161500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224161500 +0000" stop="20261224164500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224164500 +0000" stop="20261224174500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224174500 +0000" stop="20261224181500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224181500 +0000" stop="20261224191500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224191500 +0000" stop="20261224204500 +0000" channel="arenasports1"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224204500 +0000" stop="20261224224500 +0000" channel="arenasports1"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224224500 +0000" stop="20261224231500 +0000" channel="arenasports1"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224231500 +0000" stop="20261225004500 +0000" channel="arenasports1"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
 <programme start="20261201231500 +0000" stop="20261202001500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
 <programme start="20261202001500 +0000" stop="20261202011500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
 <programme start="20261202011500 +0000" stop="20261202014500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
@@ -2614,52 +2548,52 @@
 <programme start="20261222211500 +0000" stop="20261222221500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
 <programme start="20261222221500 +0000" stop="20261222231500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
 <programme start="20261222231500 +0000" stop="20261223001500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261129231500 +0000" stop="20261130001500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130001500 +0000" stop="20261130011500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130011500 +0000" stop="20261130024500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130024500 +0000" stop="20261130031500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130031500 +0000" stop="20261130044500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130044500 +0000" stop="20261130051500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130051500 +0000" stop="20261130054500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130054500 +0000" stop="20261130074500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130074500 +0000" stop="20261130091500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130091500 +0000" stop="20261130104500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130104500 +0000" stop="20261130121500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130121500 +0000" stop="20261130141500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130141500 +0000" stop="20261130144500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130144500 +0000" stop="20261130161500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130161500 +0000" stop="20261130174500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130174500 +0000" stop="20261130184500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130184500 +0000" stop="20261130194500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130194500 +0000" stop="20261130204500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130204500 +0000" stop="20261130211500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130211500 +0000" stop="20261130231500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130231500 +0000" stop="20261130234500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130234500 +0000" stop="20261201001500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201001500 +0000" stop="20261201011500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201011500 +0000" stop="20261201031500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201031500 +0000" stop="20261201034500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201034500 +0000" stop="20261201044500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201044500 +0000" stop="20261201051500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201051500 +0000" stop="20261201064500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201064500 +0000" stop="20261201074500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201074500 +0000" stop="20261201081500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201081500 +0000" stop="20261201094500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201094500 +0000" stop="20261201101500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201101500 +0000" stop="20261201111500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201111500 +0000" stop="20261201114500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201114500 +0000" stop="20261201121500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201121500 +0000" stop="20261201141500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201141500 +0000" stop="20261201151500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201151500 +0000" stop="20261201154500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201154500 +0000" stop="20261201161500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201161500 +0000" stop="20261201164500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201164500 +0000" stop="20261201174500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201174500 +0000" stop="20261201191500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201191500 +0000" stop="20261201204500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201204500 +0000" stop="20261201214500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201214500 +0000" stop="20261201221500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201221500 +0000" stop="20261201231500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223001500 +0000" stop="20261223011500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223011500 +0000" stop="20261223014500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223014500 +0000" stop="20261223034500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223034500 +0000" stop="20261223041500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223041500 +0000" stop="20261223044500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223044500 +0000" stop="20261223051500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223051500 +0000" stop="20261223061500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223061500 +0000" stop="20261223064500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223064500 +0000" stop="20261223074500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223074500 +0000" stop="20261223091500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223091500 +0000" stop="20261223094500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223094500 +0000" stop="20261223104500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223104500 +0000" stop="20261223114500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223114500 +0000" stop="20261223134500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223134500 +0000" stop="20261223154500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223154500 +0000" stop="20261223164500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223164500 +0000" stop="20261223174500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223174500 +0000" stop="20261223191500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223191500 +0000" stop="20261223201500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223201500 +0000" stop="20261223204500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223204500 +0000" stop="20261223214500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223214500 +0000" stop="20261223234500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223234500 +0000" stop="20261224011500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224011500 +0000" stop="20261224021500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224021500 +0000" stop="20261224024500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224024500 +0000" stop="20261224034500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224034500 +0000" stop="20261224054500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224054500 +0000" stop="20261224074500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224074500 +0000" stop="20261224094500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224094500 +0000" stop="20261224101500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224101500 +0000" stop="20261224114500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224114500 +0000" stop="20261224124500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224124500 +0000" stop="20261224131500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224131500 +0000" stop="20261224134500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224134500 +0000" stop="20261224144500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224144500 +0000" stop="20261224154500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224154500 +0000" stop="20261224164500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224164500 +0000" stop="20261224171500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224171500 +0000" stop="20261224174500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224174500 +0000" stop="20261224191500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224191500 +0000" stop="20261224201500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224201500 +0000" stop="20261224204500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224204500 +0000" stop="20261224214500 +0000" channel="arenasports2"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224214500 +0000" stop="20261224224500 +0000" channel="arenasports2"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224224500 +0000" stop="20261224234500 +0000" channel="arenasports2"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224234500 +0000" stop="20261225014500 +0000" channel="arenasports2"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
 <programme start="20261201231500 +0000" stop="20261202001500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
 <programme start="20261202001500 +0000" stop="20261202011500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
 <programme start="20261202011500 +0000" stop="20261202024500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
@@ -3123,56 +3057,51 @@
 <programme start="20261222214500 +0000" stop="20261222221500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
 <programme start="20261222221500 +0000" stop="20261222231500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
 <programme start="20261222231500 +0000" stop="20261223001500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261129231500 +0000" stop="20261130011500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130011500 +0000" stop="20261130021500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130021500 +0000" stop="20261130024500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130024500 +0000" stop="20261130034500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130034500 +0000" stop="20261130041500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130041500 +0000" stop="20261130054500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130054500 +0000" stop="20261130071500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130071500 +0000" stop="20261130074500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130074500 +0000" stop="20261130084500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130084500 +0000" stop="20261130094500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130094500 +0000" stop="20261130101500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130101500 +0000" stop="20261130104500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130104500 +0000" stop="20261130114500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130114500 +0000" stop="20261130121500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130121500 +0000" stop="20261130131500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130131500 +0000" stop="20261130134500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130134500 +0000" stop="20261130141500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130141500 +0000" stop="20261130154500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130154500 +0000" stop="20261130174500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130174500 +0000" stop="20261130184500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130184500 +0000" stop="20261130204500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261130204500 +0000" stop="20261130214500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261130214500 +0000" stop="20261130231500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130231500 +0000" stop="20261130234500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261130234500 +0000" stop="20261201001500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201001500 +0000" stop="20261201014500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201014500 +0000" stop="20261201021500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201021500 +0000" stop="20261201024500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201024500 +0000" stop="20261201044500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201044500 +0000" stop="20261201051500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201051500 +0000" stop="20261201054500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201054500 +0000" stop="20261201064500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201064500 +0000" stop="20261201071500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201071500 +0000" stop="20261201074500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201074500 +0000" stop="20261201081500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201081500 +0000" stop="20261201091500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201091500 +0000" stop="20261201094500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201094500 +0000" stop="20261201104500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201104500 +0000" stop="20261201111500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201111500 +0000" stop="20261201121500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201121500 +0000" stop="20261201124500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201124500 +0000" stop="20261201134500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201134500 +0000" stop="20261201144500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201144500 +0000" stop="20261201154500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201154500 +0000" stop="20261201164500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201164500 +0000" stop="20261201184500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
-<programme start="20261201184500 +0000" stop="20261201191500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261201191500 +0000" stop="20261201201500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
-<programme start="20261201201500 +0000" stop="20261201214500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
-<programme start="20261201214500 +0000" stop="20261201224500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223001500 +0000" stop="20261223011500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223011500 +0000" stop="20261223024500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223024500 +0000" stop="20261223031500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223031500 +0000" stop="20261223051500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223051500 +0000" stop="20261223061500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223061500 +0000" stop="20261223071500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223071500 +0000" stop="20261223081500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223081500 +0000" stop="20261223101500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223101500 +0000" stop="20261223114500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223114500 +0000" stop="20261223121500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223121500 +0000" stop="20261223124500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223124500 +0000" stop="20261223131500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223131500 +0000" stop="20261223151500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223151500 +0000" stop="20261223154500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223154500 +0000" stop="20261223161500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223161500 +0000" stop="20261223164500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223164500 +0000" stop="20261223174500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223174500 +0000" stop="20261223194500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223194500 +0000" stop="20261223204500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223204500 +0000" stop="20261223214500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223214500 +0000" stop="20261223221500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223221500 +0000" stop="20261223231500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223231500 +0000" stop="20261224001500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224001500 +0000" stop="20261224004500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224004500 +0000" stop="20261224011500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224011500 +0000" stop="20261224021500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224021500 +0000" stop="20261224031500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224031500 +0000" stop="20261224051500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224051500 +0000" stop="20261224061500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224061500 +0000" stop="20261224064500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224064500 +0000" stop="20261224081500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224081500 +0000" stop="20261224091500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224091500 +0000" stop="20261224111500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224111500 +0000" stop="20261224114500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224114500 +0000" stop="20261224124500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224124500 +0000" stop="20261224134500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224134500 +0000" stop="20261224151500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224151500 +0000" stop="20261224154500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224154500 +0000" stop="20261224171500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224171500 +0000" stop="20261224191500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224191500 +0000" stop="20261224204500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224204500 +0000" stop="20261224214500 +0000" channel="goaltv"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224214500 +0000" stop="20261224224500 +0000" channel="goaltv"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224224500 +0000" stop="20261224231500 +0000" channel="goaltv"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224231500 +0000" stop="20261225001500 +0000" channel="goaltv"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
 <programme start="20261201224500 +0000" stop="20261202004500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
 <programme start="20261202004500 +0000" stop="20261202021500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
 <programme start="20261202021500 +0000" stop="20261202031500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
@@ -3648,45 +3577,47 @@
 <programme start="20261222201500 +0000" stop="20261222214500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
 <programme start="20261222214500 +0000" stop="20261222224500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
 <programme start="20261222224500 +0000" stop="20261223004500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
-<programme start="20261130000000 +0000" stop="20261130010000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130010000 +0000" stop="20261130023000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130023000 +0000" stop="20261130030000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130040000 +0000" stop="20261130043000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130043000 +0000" stop="20261130053000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130053000 +0000" stop="20261130063000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130063000 +0000" stop="20261130073000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130073000 +0000" stop="20261130093000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130093000 +0000" stop="20261130103000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130103000 +0000" stop="20261130113000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130113000 +0000" stop="20261130130000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130130000 +0000" stop="20261130140000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130140000 +0000" stop="20261130143000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130143000 +0000" stop="20261130163000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130163000 +0000" stop="20261130180000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130180000 +0000" stop="20261130183000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130183000 +0000" stop="20261130203000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130203000 +0000" stop="20261130223000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130223000 +0000" stop="20261130233000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130233000 +0000" stop="20261201010000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201010000 +0000" stop="20261201023000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201023000 +0000" stop="20261201030000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201030000 +0000" stop="20261201050000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201050000 +0000" stop="20261201070000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201070000 +0000" stop="20261201090000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201090000 +0000" stop="20261201093000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201093000 +0000" stop="20261201110000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201110000 +0000" stop="20261201120000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201120000 +0000" stop="20261201123000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201123000 +0000" stop="20261201130000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201130000 +0000" stop="20261201150000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201150000 +0000" stop="20261201153000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201153000 +0000" stop="20261201160000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201160000 +0000" stop="20261201170000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201170000 +0000" stop="20261201190000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201190000 +0000" stop="20261201200000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201200000 +0000" stop="20261201220000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201220000 +0000" stop="20261201230000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223004500 +0000" stop="20261223021500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223021500 +0000" stop="20261223031500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223031500 +0000" stop="20261223034500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223034500 +0000" stop="20261223044500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223044500 +0000" stop="20261223064500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223064500 +0000" stop="20261223074500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223074500 +0000" stop="20261223094500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223094500 +0000" stop="20261223101500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223101500 +0000" stop="20261223111500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223111500 +0000" stop="20261223121500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223121500 +0000" stop="20261223124500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223124500 +0000" stop="20261223141500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223141500 +0000" stop="20261223154500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223154500 +0000" stop="20261223174500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223174500 +0000" stop="20261223194500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223194500 +0000" stop="20261223204500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223204500 +0000" stop="20261223214500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261223214500 +0000" stop="20261223221500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261223221500 +0000" stop="20261223224500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261223224500 +0000" stop="20261223234500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261223234500 +0000" stop="20261224001500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224001500 +0000" stop="20261224011500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224011500 +0000" stop="20261224024500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224024500 +0000" stop="20261224041500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224041500 +0000" stop="20261224044500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224044500 +0000" stop="20261224064500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224064500 +0000" stop="20261224074500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224074500 +0000" stop="20261224091500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224091500 +0000" stop="20261224111500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224111500 +0000" stop="20261224124500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224124500 +0000" stop="20261224134500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224134500 +0000" stop="20261224141500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224141500 +0000" stop="20261224154500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224154500 +0000" stop="20261224161500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224161500 +0000" stop="20261224181500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224181500 +0000" stop="20261224201500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224201500 +0000" stop="20261224211500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
+<programme start="20261224211500 +0000" stop="20261224214500 +0000" channel="racinglive"><title>Matchday Live</title><desc>Live coverage of today's big game.</desc></programme>
+<programme start="20261224214500 +0000" stop="20261224221500 +0000" channel="racinglive"><title>Goals Round-Up</title><desc>Every goal from the weekend.</desc></programme>
+<programme start="20261224221500 +0000" stop="20261224224500 +0000" channel="racinglive"><title>Grand Prix Qualifying</title><desc>Who takes pole position?</desc></programme>
+<programme start="20261224224500 +0000" stop="20261225001500 +0000" channel="racinglive"><title>Sports Desk</title><desc>The latest sports news and interviews.</desc></programme>
 <programme start="20261201230000 +0000" stop="20261202003000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
 <programme start="20261202003000 +0000" stop="20261202013000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
 <programme start="20261202013000 +0000" stop="20261202020000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
@@ -4129,51 +4060,48 @@
 <programme start="20261222200000 +0000" stop="20261222220000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
 <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
 <programme start="20261222230000 +0000" stop="20261223003000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261129233000 +0000" stop="20261130003000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130003000 +0000" stop="20261130010000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130010000 +0000" stop="20261130020000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130020000 +0000" stop="20261130030000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130030000 +0000" stop="20261130033000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130033000 +0000" stop="20261130050000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130050000 +0000" stop="20261130053000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130053000 +0000" stop="20261130073000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130073000 +0000" stop="20261130080000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130080000 +0000" stop="20261130090000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130090000 +0000" stop="20261130103000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130103000 +0000" stop="20261130113000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130113000 +0000" stop="20261130123000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130123000 +0000" stop="20261130130000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130130000 +0000" stop="20261130143000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130143000 +0000" stop="20261130163000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130163000 +0000" stop="20261130170000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130190000 +0000" stop="20261130193000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130193000 +0000" stop="20261130203000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261130203000 +0000" stop="20261130213000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261130213000 +0000" stop="20261130233000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261130233000 +0000" stop="20261201003000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201003000 +0000" stop="20261201010000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201010000 +0000" stop="20261201020000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201020000 +0000" stop="20261201023000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201023000 +0000" stop="20261201033000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201033000 +0000" stop="20261201040000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201040000 +0000" stop="20261201053000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201053000 +0000" stop="20261201063000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201063000 +0000" stop="20261201070000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201070000 +0000" stop="20261201080000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201080000 +0000" stop="20261201083000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201083000 +0000" stop="20261201090000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201090000 +0000" stop="20261201100000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201100000 +0000" stop="20261201113000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201113000 +0000" stop="20261201123000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201123000 +0000" stop="20261201140000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201140000 +0000" stop="20261201143000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201143000 +0000" stop="20261201163000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201163000 +0000" stop="20261201183000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
-<programme start="20261201183000 +0000" stop="20261201203000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261201203000 +0000" stop="20261201223000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
-<programme start="20261201223000 +0000" stop="20261201230000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223003000 +0000" stop="20261223013000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223013000 +0000" stop="20261223020000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223060000 +0000" stop="20261223073000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223073000 +0000" stop="20261223090000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223090000 +0000" stop="20261223110000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223120000 +0000" stop="20261223123000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223123000 +0000" stop="20261223133000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223133000 +0000" stop="20261223153000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223153000 +0000" stop="20261223160000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223170000 +0000" stop="20261223173000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223173000 +0000" stop="20261223180000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223180000 +0000" stop="20261223200000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223200000 +0000" stop="20261223203000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223203000 +0000" stop="20261223213000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223213000 +0000" stop="20261223223000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223223000 +0000" stop="20261223230000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223230000 +0000" stop="20261224010000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224010000 +0000" stop="20261224023000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224023000 +0000" stop="20261224033000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224040000 +0000" stop="20261224053000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224053000 +0000" stop="20261224063000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224063000 +0000" stop="20261224080000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224080000 +0000" stop="20261224090000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224090000 +0000" stop="20261224103000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224103000 +0000" stop="20261224120000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224120000 +0000" stop="20261224123000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224123000 +0000" stop="20261224140000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224140000 +0000" stop="20261224153000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224153000 +0000" stop="20261224173000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224173000 +0000" stop="20261224183000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224183000 +0000" stop="20261224190000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224190000 +0000" stop="20261224200000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224200000 +0000" stop="20261224213000 +0000" channel="cinemamax"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="cinemamax"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224220000 +0000" stop="20261225000000 +0000" channel="cinemamax"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
 <programme start="20261201230000 +0000" stop="20261202003000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
 <programme start="20261202003000 +0000" stop="20261202013000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
 <programme start="20261202013000 +0000" stop="20261202033000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
@@ -4649,44 +4577,51 @@
 <programme start="20261222203000 +0000" stop="20261222223000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
 <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
 <programme start="20261222230000 +0000" stop="20261223003000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
-<programme start="20261129224500 +0000" stop="20261130004500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261130004500 +0000" stop="20261130021500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261130021500 +0000" stop="20261130031500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261130031500 +0000" stop="20261130051500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261130051500 +0000" stop="20261130054500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261130054500 +0000" stop="20261130064500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261130064500 +0000" stop="20261130084500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261130084500 +0000" stop="20261130091500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261130091500 +0000" stop="20261130094500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261130094500 +0000" stop="20261130104500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261130104500 +0000" stop="20261130121500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261130121500 +0000" stop="20261130134500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261130134500 +0000" stop="20261130154500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261130154500 +0000" stop="20261130174500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261130174500 +0000" stop="20261130191500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261130191500 +0000" stop="20261130201500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261130201500 +0000" stop="20261130211500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261130211500 +0000" stop="20261130214500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261130214500 +0000" stop="20261130221500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261130221500 +0000" stop="20261130224500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261130224500 +0000" stop="20261130234500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261130234500 +0000" stop="20261201014500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261201014500 +0000" stop="20261201021500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261201021500 +0000" stop="20261201034500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261201034500 +0000" stop="20261201044500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261201044500 +0000" stop="20261201064500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261201064500 +0000" stop="20261201074500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261201074500 +0000" stop="20261201081500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261201081500 +0000" stop="20261201101500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261201101500 +0000" stop="20261201121500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261201121500 +0000" stop="20261201134500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261201134500 +0000" stop="20261201144500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261201144500 +0000" stop="20261201161500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261201161500 +0000" stop="20261201171500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261201171500 +0000" stop="20261201191500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261201191500 +0000" stop="20261201211500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
-<programme start="20261201211500 +0000" stop="20261201221500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
-<programme start="20261201221500 +0000" stop="20261201234500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223003000 +0000" stop="20261223013000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223013000 +0000" stop="20261223033000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223033000 +0000" stop="20261223050000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223050000 +0000" stop="20261223063000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223063000 +0000" stop="20261223080000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223080000 +0000" stop="20261223100000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223120000 +0000" stop="20261223133000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223133000 +0000" stop="20261223153000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223153000 +0000" stop="20261223170000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223170000 +0000" stop="20261223190000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223190000 +0000" stop="20261223193000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261223220000 +0000" stop="20261223233000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261223233000 +0000" stop="20261224003000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224020000 +0000" stop="20261224023000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224023000 +0000" stop="20261224033000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224043000 +0000" stop="20261224050000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224050000 +0000" stop="20261224053000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224053000 +0000" stop="20261224063000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224063000 +0000" stop="20261224073000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224073000 +0000" stop="20261224093000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224093000 +0000" stop="20261224110000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224110000 +0000" stop="20261224113000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224120000 +0000" stop="20261224133000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224133000 +0000" stop="20261224140000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224143000 +0000" stop="20261224153000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224153000 +0000" stop="20261224163000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224163000 +0000" stop="20261224170000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224170000 +0000" stop="20261224190000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224190000 +0000" stop="20261224210000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
+<programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="classicreel"><title>Iron Horizon</title><desc>Action across a frozen frontier.</desc></programme>
+<programme start="20261224223000 +0000" stop="20261224233000 +0000" channel="classicreel"><title>Midnight Express Line</title><desc>A thriller aboard the last train out.</desc></programme>
+<programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="classicreel"><title>The Last Summer</title><desc>A heartfelt coming-of-age story.</desc></programme>
 <programme start="20261201234500 +0000" stop="20261202011500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
 <programme start="20261202011500 +0000" stop="20261202014500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
 <programme start="20261202014500 +0000" stop="20261202024500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
@@ -5144,4 +5079,53 @@
 <programme start="20261222211500 +0000" stop="20261222221500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
 <programme start="20261222221500 +0000" stop="20261222234500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
 <programme start="20261222234500 +0000" stop="20261223011500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223011500 +0000" stop="20261223014500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223014500 +0000" stop="20261223024500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223024500 +0000" stop="20261223031500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223031500 +0000" stop="20261223051500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223051500 +0000" stop="20261223054500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223054500 +0000" stop="20261223074500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223074500 +0000" stop="20261223081500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223081500 +0000" stop="20261223084500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223084500 +0000" stop="20261223091500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223091500 +0000" stop="20261223094500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223094500 +0000" stop="20261223114500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223114500 +0000" stop="20261223121500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223121500 +0000" stop="20261223131500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223131500 +0000" stop="20261223144500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223144500 +0000" stop="20261223154500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223154500 +0000" stop="20261223161500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223161500 +0000" stop="20261223171500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223171500 +0000" stop="20261223174500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223174500 +0000" stop="20261223184500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223184500 +0000" stop="20261223191500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223191500 +0000" stop="20261223201500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223201500 +0000" stop="20261223204500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223204500 +0000" stop="20261223214500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261223214500 +0000" stop="20261223221500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261223221500 +0000" stop="20261224001500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261224001500 +0000" stop="20261224004500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261224004500 +0000" stop="20261224014500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261224014500 +0000" stop="20261224024500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261224024500 +0000" stop="20261224034500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261224034500 +0000" stop="20261224041500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261224041500 +0000" stop="20261224044500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261224044500 +0000" stop="20261224064500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261224064500 +0000" stop="20261224074500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261224074500 +0000" stop="20261224091500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261224091500 +0000" stop="20261224094500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261224094500 +0000" stop="20261224104500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261224104500 +0000" stop="20261224111500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261224111500 +0000" stop="20261224124500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261224124500 +0000" stop="20261224134500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261224134500 +0000" stop="20261224151500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261224151500 +0000" stop="20261224164500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261224164500 +0000" stop="20261224171500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261224171500 +0000" stop="20261224181500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261224181500 +0000" stop="20261224194500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261224194500 +0000" stop="20261224214500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261224214500 +0000" stop="20261224221500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261224221500 +0000" stop="20261224224500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
+<programme start="20261224224500 +0000" stop="20261224231500 +0000" channel="beattv"><title>Top 40 Countdown</title><desc>This week's biggest hits.</desc></programme>
+<programme start="20261224231500 +0000" stop="20261225004500 +0000" channel="beattv"><title>Live Lounge Session</title><desc>Stripped-back live performances.</desc></programme>
 </tv>
