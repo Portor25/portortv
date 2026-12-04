@@ -220,6 +220,14 @@
     .tick-list { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; color: #d9dcec; font-size: 15px; }
     .tick-list li { position: relative; padding-left: 28px; }
     .tick-list li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--mint); font-weight: 900; }
+    .looks-pair { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .looks-pair figure, .looks-more figure { margin: 0; }
+    .looks-pair img, .looks-more img { width: 100%; height: auto; border-radius: 16px; border: 1px solid rgba(255,255,255,.12); box-shadow: 0 22px 48px rgba(0,0,0,.28); }
+    .looks-pair figcaption, .looks-more figcaption { margin-top: 10px; color: #cdd2e2; font-size: 15px; font-weight: 800; }
+    .looks-pair figcaption span, .looks-more figcaption span { display: block; color: var(--muted); font-weight: 500; font-size: 13px; margin-top: 3px; }
+    .looks-more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 34px; }
+    .looks-note { margin-top: 26px; color: var(--muted); font-size: 14px; text-align: center; }
+    @media (max-width: 900px) { .looks-pair, .looks-more { grid-template-columns: 1fr; } }
     .stack { display: grid; gap: 16px; }
     .stack img, .settings-grid img { width: 100%; height: auto; border-radius: 16px; border: 1px solid rgba(255,255,255,.12); box-shadow: 0 22px 48px rgba(0,0,0,.28); }
     .stack img:nth-child(2) { width: 82%; margin-left: auto; margin-top: -60px; position: relative; }
@@ -300,6 +308,7 @@
       </a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#features">Features</a>
+        <a href="#looks">New look</a>
         <a href="#screenshots">Screenshots</a>
         <a href="#movies">Movies &amp; series</a>
         <a href="#settings">Settings</a>
@@ -330,10 +339,10 @@
         <div class="tv-stage" aria-label="Illustration of PortorTV's live TV guide">
           <div class="stage-glow"></div>
           <div class="tv-frame">
-            <div class="tv-screen tv-real"><img src="img/guide.webp" alt="PortorTV's TV guide with a live preview" width="1280" height="720"></div>
+            <div class="tv-screen tv-real"><img src="img/new-guide.webp" alt="PortorTV's TV guide in the New look, with a live preview" width="1280" height="720"></div>
           </div>
           <div class="tv-stand"></div><div class="tv-foot"></div>
-          <div class="float-chip"><span class="float-dot"></span> The guide at a glance</div>
+          <div class="float-chip"><span class="float-dot"></span> New look: out now</div>
         </div>
       </div>
     </section>
@@ -359,6 +368,22 @@
       </div>
     </section>
 
+    <section class="section" id="looks">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">New in PortorTV <span class="premium" style="margin-left:6px">Premium</span></div><h2>Two looks.<br>You choose.</h2><p>Keep the Classic look you know, or switch to the New look: rounded and glowing, with a new TV guide, a Home screen and streaming-style movies and series. Change it any time in Settings › Appearance › Look.</p></div>
+        <div class="looks-pair">
+          <figure><img src="img/classic-guide.webp" alt="The TV guide in the Classic look" loading="lazy" width="1280" height="720"><figcaption>Classic<span>Clear and simple. Free for everyone.</span></figcaption></figure>
+          <figure><img src="img/new-guide.webp" alt="The TV guide in the New look" loading="lazy" width="1280" height="720"><figcaption>New look<span>Premium, and part of the free 7-day trial.</span></figcaption></figure>
+        </div>
+        <div class="looks-more">
+          <figure><img src="img/new-home.webp" alt="The New look's Home screen with what's live now and your channels" loading="lazy" width="1280" height="720"><figcaption>Home<span>What's on now, your channels, new films and series in one place</span></figcaption></figure>
+          <figure><img src="img/new-home-rows.webp" alt="New films and series rows on the New look's Home screen" loading="lazy" width="1280" height="720"><figcaption>Films &amp; series rows<span>Streaming-style rows, one per category</span></figcaption></figure>
+          <figure><img src="img/new-settings-look.webp" alt="Settings, Appearance, with the Look, Background and Your photo options" loading="lazy" width="1280" height="720"><figcaption>Make it yours<span>Glow, Aurora or Dark backgrounds, any accent colour, or your own photo</span></figcaption></figure>
+        </div>
+        <p class="looks-note">The New look is out now in the download version for Fire TV and Android boxes. The Google Play update follows once Google has reviewed it. Screenshots use demo channels.</p>
+      </div>
+    </section>
+
     <section class="section screens-section" id="screenshots">
       <div class="wrap">
         <div class="section-head"><div class="eyebrow">A look inside</div><h2>See it on your TV.</h2><p>A clean layout that feels at home on a television, with the details you need one click away.</p></div>
@@ -371,7 +396,7 @@
           <figure class="real-shot"><img src="img/movies-categories.webp" alt="Movies with categories" loading="lazy" width="1280" height="720"><figcaption>Movies with categories, search and watch history</figcaption></figure>
           <figure class="real-shot"><img src="img/search.webp" alt="Search channels, programmes and films together" loading="lazy" width="1280" height="720"><figcaption>Search channels, programmes and films together</figcaption></figure>
         </div>
-        <p class="demo-note">Screenshots use demo channels. Scroll sideways to see more.</p>
+        <p class="demo-note">Screenshots show the Classic look with demo channels. Scroll sideways to see more.</p>
       </div>
     </section>
 
@@ -420,11 +445,12 @@
           <thead><tr><th>Feature</th><th>Free</th><th>Premium</th></tr></thead>
           <tbody>
             <tr><td>One playlist with the full TV guide</td><td class="yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Player, recent channels, search and themes</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>Player, recent channels, search, themes and the Classic look</td><td class="yes">✓</td><td class="yes">✓</td></tr>
             <tr><td>Rename channels and make your own groups</td><td class="yes">✓</td><td class="yes">✓</td></tr>
             <tr><td>Type on your phone with a QR code</td><td class="yes">✓</td><td class="yes">✓</td></tr>
             <tr><td>Auto-reconnect when a stream drops</td><td class="yes">✓</td><td class="yes">✓</td></tr>
             <tr><td>Fold playlists, preview size, play on start-up, channel name as guide</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>New look: Home screen, new TV guide, your own photo as the background</td><td class="no">–</td><td class="yes">✓</td></tr>
             <tr><td>Sports hub, league tables and your teams' fixtures</td><td class="no">–</td><td class="yes">✓</td></tr>
             <tr><td>Multiview</td><td class="no">–</td><td class="yes">✓</td></tr>
             <tr><td>Multiple playlists</td><td class="no">–</td><td class="yes">✓</td></tr>
