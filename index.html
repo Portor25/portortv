@@ -255,6 +255,11 @@
       .shot-card:first-child { grid-column: 1 / -1; }
       .shot-card:nth-child(2) { transform: none; }
     }
+    @media (max-width: 1100px) {
+      .nav-links { gap: 18px; }
+      .nav-links a { white-space: nowrap; }
+      .nav-links a[href="#looks"], .nav-links a[href="#settings"], .nav-links a[href="#screenshots"] { display: none; }
+    }
     @media (max-width: 620px) {
       .wrap { width: min(100% - 32px, var(--max)); }
       .nav { height: 64px; }
@@ -316,6 +321,7 @@
         <a href="#settings">Settings</a>
         <a href="#download">Download</a>
         <a href="#faq">Help</a>
+        <a href="https://reddit.com/r/PortorTV/" target="_blank" rel="noopener">Community</a>
         <a class="nav-cta" href="#download">Get PortorTV</a>
       </nav>
     </div>
@@ -552,7 +558,7 @@
 
     <section class="section faq" id="faq">
       <div class="wrap">
-        <div class="section-head"><div class="eyebrow">Good to know</div><h2>Questions.</h2></div>
+        <div class="section-head"><div class="eyebrow">Good to know</div><h2>Questions.</h2><p>Join the PortorTV community on <a href="https://reddit.com/r/PortorTV/" target="_blank" rel="noopener"><strong>r/PortorTV</strong></a>: news of every update, tips, and a place to ask questions and share your ideas. Many new features started there.</p></div>
         <div class="faq-list">
           <details><summary>Does PortorTV come with channels?</summary><p>No. PortorTV is a player only. Add a playlist from your own TV provider: an M3U link, an Xtream Codes login or a Stalker portal. You can also add your own Plex, Jellyfin or Emby server, or Stremio add-ons.</p></details>
           <details><summary>Is it free?</summary><p>Yes. When you first install PortorTV you get every Premium feature free for 7 days, with no payment needed. After that it carries on as the free version, which plays one playlist with the full TV guide (your top playlist stays free; the others wait until you get Premium). Premium adds the sports hub, multiview, more playlists, movies and series, recording and more.</p></details>
