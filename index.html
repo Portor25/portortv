@@ -29,6 +29,7 @@
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+    section[id] { scroll-margin-top: 72px; }
     body {
       margin: 0;
       background: var(--night);
@@ -300,6 +301,25 @@
       .footer-row { align-items: flex-start; flex-direction: column; }
       .footer-links { gap: 14px; }
     }
+    .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .facts span { padding: 6px 12px; border: 1px solid rgba(255,255,255,.12); border-radius: 999px; background: rgba(255,255,255,.04); color: #dfe3f3; font-size: 12px; font-weight: 700; }
+    .facts b { color: var(--mint); }
+    .sports-section { background: radial-gradient(ellipse at 80% 20%, rgba(34,197,94,.10), transparent 45%), linear-gradient(180deg, #0a0d18, #0d1120); }
+    .sports-section .real-shot { box-shadow: 0 30px 70px rgba(0,0,0,.45), 0 0 60px rgba(34,197,94,.12); }
+    .why { background: #0d1120; }
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    .why-card { padding: 26px; border: 1px solid var(--line); border-radius: 20px; background: linear-gradient(145deg, rgba(24,30,49,.88), rgba(15,20,34,.88)); }
+    .why-big { font-size: 34px; font-weight: 850; letter-spacing: -.05em; line-height: 1; background: linear-gradient(135deg, #c4b5fd, var(--mint)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .why-card h3 { margin: 12px 0 8px; font-size: 18px; letter-spacing: -.03em; }
+    .why-card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .videos { background: #0a0d18; }
+    .video-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .video-card { margin: 0; overflow: hidden; border: 1px solid rgba(255,255,255,.12); border-radius: 18px; background: #151b2b; }
+    .video-card img { width: 100%; height: auto; transition: filter .2s ease; } .video-card a:hover img { filter: brightness(1.12); }
+    .video-card figcaption { padding: 14px 16px 16px; color: #cdd2e2; font-size: 14px; font-weight: 700; }
+    .video-card figcaption span { display: block; color: var(--muted); font-weight: 500; font-size: 13px; margin-top: 2px; }
+    @media (max-width: 900px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 620px) { .why-grid, .video-grid { grid-template-columns: 1fr; } }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; }
@@ -314,7 +334,10 @@
         <span>PortorDevs</span>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
+        <a href="#sports">Sports</a>
+        <a href="#why">Why PortorTV</a>
         <a href="#features">Features</a>
+        <a href="#videos">Videos</a>
         <a href="#looks">New look</a>
         <a href="#screenshots">Screenshots</a>
         <a href="#movies">Movies &amp; series</a>
@@ -342,6 +365,7 @@
             </a>
             <a class="button button-quiet" href="#download">Fire TV &amp; other devices <span aria-hidden="true">↗</span></a>
           </div>
+          <div class="facts" aria-label="Quick facts"><span><b>~5 MB</b> app</span><span><b>No</b> account</span><span><b>No</b> ads or tracking</span><span><b>5</b> devices per purchase</span></div>
           <div class="hero-meta"><span>Built for the TV remote</span><i></i><span>Your playlist, your choice</span></div>
         </div>
         <div class="tv-stage" aria-label="Illustration of PortorTV's live TV guide">
@@ -350,7 +374,7 @@
             <div class="tv-screen tv-real"><img src="img/new-guide.webp" alt="PortorTV's TV guide in the New look, with a live preview" width="1280" height="720"></div>
           </div>
           <div class="tv-stand"></div><div class="tv-foot"></div>
-          <div class="float-chip"><span class="float-dot"></span> New look: out now</div>
+          <div class="float-chip"><span class="float-dot"></span> v57 out now</div>
         </div>
       </div>
     </section>
@@ -358,6 +382,52 @@
     <aside class="notice">
       <div class="wrap notice-inner"><span class="notice-mark" aria-hidden="true">i</span><span><strong>PortorTV is a player only.</strong> It doesn’t include any channels, playlists or content. You need a playlist from your own TV provider (M3U link, Xtream Codes login or Stalker portal), or your own Plex, Jellyfin or Emby server.</span></div>
     </aside>
+
+    <section class="section sports-section" id="sports">
+      <div class="wrap showcase">
+        <div class="showcase-copy">
+          <div class="eyebrow">Sports hub <span class="premium" style="margin-left:6px">Premium</span></div>
+          <h2>Every game. On your own channels.</h2>
+          <p>Stop hunting through hundreds of channels. The Sports hub shows today's games and which of <strong>your</strong> channels is showing each one. Press OK and you're watching.</p>
+          <ul class="tick-list">
+            <li>Opens on the games found on your own channels</li>
+            <li>Live scores and match time, or turn scores off to avoid spoilers</li>
+            <li>Follow your teams and see every coming game, weeks ahead</li>
+            <li>Reminders, and hold OK to pick another channel showing the game</li>
+            <li>Football and national cups, F1, NFL, NBA, NHL, MLB and more, with league tables</li>
+          </ul>
+          <div class="hero-actions"><a class="button button-quiet" href="https://youtu.be/ZhyJHnl2oa4" target="_blank" rel="noopener">Watch the 1-minute video <span aria-hidden="true">▶</span></a></div>
+        </div>
+        <figure class="real-shot"><img src="img/sports.webp" alt="The Sports hub listing today's games with the channel showing each one" loading="lazy" width="1280" height="720"><figcaption>Sports hub: what's on and which channel (demo content)</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section why" id="why">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Why PortorTV</div><h2>Small, private and fair.</h2><p>A TV player should be quick to install, respect your privacy and not cost a fortune. That's what PortorTV is built for.</p></div>
+        <div class="why-grid">
+          <article class="why-card"><div class="why-big">~5 MB</div><h3>Tiny and quick</h3><p>A small download that installs in seconds and runs smoothly, even on older boxes and Fire TV Sticks.</p></article>
+          <article class="why-card"><div class="why-big">0</div><h3>No account, no sign-up</h3><p>No email, no password, nothing to register. Install it, add your playlist and watch.</p></article>
+          <article class="why-card"><div class="why-big">0</div><h3>Ads or tracking</h3><p>No adverts, no analytics, no tracking. Your playlist logins stay on your own box. See our <a href="privacy-policy.html" style="color:var(--mint)">privacy policy</a>.</p></article>
+          <article class="why-card"><div class="why-big">7 days</div><h3>Free Premium trial</h3><p>Every feature free for 7 days, no payment needed. After that, the free version is yours to keep.</p></article>
+          <article class="why-card"><div class="why-big">5</div><h3>Devices per purchase</h3><p>One Premium purchase covers 5 devices: Google TV, Android TV, Fire TV, phones and tablets. Need more? Add 5 more at a time.</p></article>
+          <article class="why-card"><div class="why-big">You</div><h3>Built with you</h3><p>Many features started as ideas from <a href="https://reddit.com/r/PortorTV/" target="_blank" rel="noopener" style="color:var(--mint)">r/PortorTV</a>. Tell us what you'd like next.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section videos" id="videos">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Video guides</div><h2>See it in action.</h2><p>Short videos showing how to set up PortorTV and get the most from it.</p></div>
+        <div class="video-grid">
+          <figure class="video-card"><a href="https://youtu.be/2gOZp8J9xD4" target="_blank" rel="noopener" aria-label="Watch on YouTube: How to set up PortorTV"><img src="img/video-a-getting-started.webp" alt="" loading="lazy" width="960" height="540"></a><figcaption>How to set up PortorTV<span>Playlist, TV guide, Movies &amp; Series, Sports hub and backup</span></figcaption></figure>
+          <figure class="video-card"><a href="https://youtu.be/ZhyJHnl2oa4" target="_blank" rel="noopener" aria-label="Watch on YouTube: PortorTV Sports hub"><img src="img/video-b-sports-hub.webp" alt="" loading="lazy" width="960" height="540"></a><figcaption>The Sports hub<span>Every game on your own channels</span></figcaption></figure>
+          <figure class="video-card"><a href="https://youtu.be/aKcBG-ZtVdA" target="_blank" rel="noopener" aria-label="Watch on YouTube: Unlock PortorTV Premium on Fire TV"><img src="img/video-c-premium-fire-tv.webp" alt="" loading="lazy" width="960" height="540"></a><figcaption>Premium on Fire TV<span>Buy once on your phone, unlock with a code</span></figcaption></figure>
+          <figure class="video-card"><a href="https://youtu.be/WkKfHQF4Bm0" target="_blank" rel="noopener" aria-label="Watch on YouTube: What's new in PortorTV v57"><img src="img/video-d-whats-new-v57.webp" alt="" loading="lazy" width="960" height="540"></a><figcaption>What's new in v57<span>Smoother scrolling and a tidier series page</span></figcaption></figure>
+        </div>
+        <p class="demo-note">Videos use demo content. Click a video to watch it on YouTube.</p>
+      </div>
+    </section>
 
     <section class="section features" id="features">
       <div class="wrap">
@@ -395,7 +465,7 @@
           <figure><img src="img/new-colour-picker.webp" alt="The colour picker with ready-made colours and Colour and Shade bars" loading="lazy" width="1280" height="720"><figcaption>Your own colour<span>10 ready-made colours, or any shade with the Colour and Shade bars</span></figcaption></figure>
           <figure><img src="img/new-movies.webp" alt="Movies in the New look with a big picture and one row per category" loading="lazy" width="1280" height="720"><figcaption>Films &amp; series<span>Streaming-style rows, plus a Home screen with what's on now</span></figcaption></figure>
         </div>
-        <p class="looks-note">The New look is out now in the download version for Fire TV and Android boxes. The Google Play update follows once Google has reviewed it. Screenshots use demo channels.</p>
+        <p class="looks-note">The New look is out now on Google Play and in the download version for Fire TV and Android boxes. Screenshots use demo channels.</p>
       </div>
     </section>
 
@@ -564,6 +634,10 @@
           <details><summary>Is it free?</summary><p>Yes. When you first install PortorTV you get every Premium feature free for 7 days, with no payment needed. After that it carries on as the free version, which plays one playlist with the full TV guide (your top playlist stays free; the others wait until you get Premium). Premium adds the sports hub, multiview, more playlists, movies and series, recording and more.</p></details>
           <details><summary>Which devices does it work on?</summary><p>Android TV and Google TV boxes and TVs, Fire TV devices running Fire OS, and Android phones and tablets (Android 7.0 or newer).</p></details>
           <details><summary>Can I use Premium on a Fire TV Stick?</summary><p>Yes. Buy Premium in PortorTV on an Android phone or tablet, then enter the code from your Fire TV in <em>Unlock another device</em>. One purchase covers 5 devices, and you can add 5 more at a time. <a href="#fire-premium">Step-by-step guide</a>.</p></details>
+          <details><summary>Do I need to make an account?</summary><p>No. There's no account, email or password. Install PortorTV, add your playlist and watch. Premium is bought through Google Play, and other devices are unlocked with a short code.</p></details>
+          <details><summary>How do I move my set-up to a new box?</summary><p>On the old box go to Settings › Backup &amp; restore › Back up to network folder (a shared folder on a PC, Mac or NAS; set it up in Settings › Recordings &amp; storage). On the new box, choose <em>Restore from a backup</em> on the first screen. Your playlists, logins, favourites and settings come back. No shared folder? Just add your playlist again; scan the QR code to type the details on your phone.</p></details>
+          <details><summary>I bought Premium but my TV box still shows the free trial</summary><p>On the box go to Settings › General › PortorTV Premium and press <em>Restore purchase</em>. The box must use the same Google account you paid with. If it still doesn't unlock, install the download version (see <a href="#download">Download</a>) and unlock it from your phone with a code, just like a Fire TV. <a href="#fire-premium">See how</a>.</p></details>
+          <details><summary>The Sports hub says the fixtures service asked us to slow down</summary><p>This usually happens with a VPN: lots of people share the same VPN address, so the sports service limits it. Turn the VPN off, switch to a different VPN server, or use your VPN's split tunnelling to let PortorTV skip the VPN.</p></details>
           <details><summary>Where can I get help or suggest a feature?</summary><p>In the app go to Settings › Help &amp; guide, join us on <a href="https://reddit.com/r/PortorTV/">r/PortorTV</a>, or email <a href="mailto:PortorDevs@gmail.com">PortorDevs@gmail.com</a>.</p></details>
         </div>
       </div>
