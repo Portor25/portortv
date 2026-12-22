@@ -314,12 +314,13 @@
     .why-card p { margin: 0; color: var(--muted); font-size: 14px; }
     .videos { background: #0a0d18; }
     .video-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .video-new { grid-template-columns: repeat(3, 1fr); margin-bottom: 20px; } .video-card video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
     .video-card { margin: 0; overflow: hidden; border: 1px solid rgba(255,255,255,.12); border-radius: 18px; background: #151b2b; }
     .video-card img { width: 100%; height: auto; transition: filter .2s ease; } .video-card a:hover img { filter: brightness(1.12); }
     .video-card figcaption { padding: 14px 16px 16px; color: #cdd2e2; font-size: 14px; font-weight: 700; }
     .video-card figcaption span { display: block; color: var(--muted); font-weight: 500; font-size: 13px; margin-top: 2px; }
     @media (max-width: 900px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 620px) { .why-grid, .video-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 620px) { .why-grid, .video-grid, .video-new { grid-template-columns: 1fr; } }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; }
@@ -419,13 +420,18 @@
     <section class="section videos" id="videos">
       <div class="wrap">
         <div class="section-head"><div class="eyebrow">Video guides</div><h2>See it in action.</h2><p>Short videos showing how to set up PortorTV and get the most from it.</p></div>
+        <div class="video-grid video-new">
+          <figure class="video-card"><video controls playsinline preload="none" poster="img/presenter-getting-started.webp" aria-label="Getting started"><source src="video/presenter-getting-started.mp4" type="video/mp4"></video><figcaption>Getting started<span>Set up PortorTV with your own playlist</span></figcaption></figure>
+          <figure class="video-card"><video controls playsinline preload="none" poster="img/presenter-what-it-can-do.webp" aria-label="What it can do"><source src="video/presenter-what-it-can-do.mp4" type="video/mp4"></video><figcaption>What it can do<span>Reminders, recording, Multiview and sports</span></figcaption></figure>
+          <figure class="video-card"><video controls playsinline preload="none" poster="img/presenter-make-it-yours.webp" aria-label="Make it yours"><source src="video/presenter-make-it-yours.mp4" type="video/mp4"></video><figcaption>Make it yours<span>Looks, themes, colours and your own photo</span></figcaption></figure>
+        </div>
         <div class="video-grid">
           <figure class="video-card"><a href="https://youtu.be/2gOZp8J9xD4" target="_blank" rel="noopener" aria-label="Watch on YouTube: How to set up PortorTV"><img src="img/video-a-getting-started.webp" alt="" loading="lazy" width="960" height="540"></a><figcaption>How to set up PortorTV<span>Playlist, TV guide, Movies &amp; Series, Sports hub and backup</span></figcaption></figure>
           <figure class="video-card"><a href="https://youtu.be/ZhyJHnl2oa4" target="_blank" rel="noopener" aria-label="Watch on YouTube: PortorTV Sports hub"><img src="img/video-b-sports-hub.webp" alt="" loading="lazy" width="960" height="540"></a><figcaption>The Sports hub<span>Every game on your own channels</span></figcaption></figure>
           <figure class="video-card"><a href="https://youtu.be/aKcBG-ZtVdA" target="_blank" rel="noopener" aria-label="Watch on YouTube: Unlock PortorTV Premium on Fire TV"><img src="img/video-c-premium-fire-tv.webp" alt="" loading="lazy" width="960" height="540"></a><figcaption>Premium on Fire TV<span>Buy once on your phone, unlock with a code</span></figcaption></figure>
           <figure class="video-card"><a href="https://youtu.be/WkKfHQF4Bm0" target="_blank" rel="noopener" aria-label="Watch on YouTube: What's new in PortorTV v57"><img src="img/video-d-whats-new-v57.webp" alt="" loading="lazy" width="960" height="540"></a><figcaption>What's new in v57<span>Smoother scrolling and a tidier series page</span></figcaption></figure>
         </div>
-        <p class="demo-note">Videos use demo content. Click a video to watch it on YouTube.</p>
+        <p class="demo-note">Videos use demo content. PortorTV is a player only: you add your own playlist. The top three play here; the others open on YouTube.</p>
       </div>
     </section>
 
